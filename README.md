@@ -14,7 +14,7 @@ The application analyzes employee information, predicts attrition risk, and prov
 
 
 
-\[Open the Live Application](YOUR\_STREAMLIT\_APP\_URL)
+\[Open the Live Application](https://employee-attrition-prediction-ed4kjacyt8mzmbsrm78qso.streamlit.app/)
 
 
 
